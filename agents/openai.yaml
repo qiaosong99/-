@@ -1,0 +1,7 @@
+interface:
+  display_name: "项目情况说明编写"
+  short_description: "根据项目合同及素材编写情况说明文档，证明项目控制权"
+  default_prompt: "请读取提供的项目素材文件夹，为该项目编写一份完整的情况说明文档。先确认是\"有下家\"还是\"无下家/自主交付\"模式。"
+
+policy:
+  allow_implicit_invocation: true
